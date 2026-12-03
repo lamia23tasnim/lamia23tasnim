@@ -80,6 +80,34 @@ A comprehensive event management platform built with Laravel to simplify event p
 [Visit Site →](https://nexevent-production-5b855893.up.railway.app)
 
 ---
+### 🎬 CinePortal
+
+**FULL-STACK WEB APPLICATION · MOVIE & SERIES DISCOVERY · USER MANAGEMENT**
+
+A web-based movie and series portal designed to help users explore content, search for titles, manage watchlists, and connect through public user profiles.
+
+**Key Highlights**
+
+- User registration and login authentication.
+- Movie and series search functionality.
+- Public user profiles.
+- Role-based access for users and administrators.
+- Admin content management.
+- Favourite and watchlist management.
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,mysql,html,css,js" />
+</p>
+
+**Software:** PHP · MySQL · HTML5 · CSS3 · JavaScript
+
+**Deployment:** Railway
+
+[Github repository →](https://github.com/lamia23tasnim/CinePortal)
+
+[Visit CinePortal →](https://secure-exploration-production-307b5ebc.up.railway.app/)
+
+---
 
 ### ❄️ Frost Siege – 3D Zombie Maze Shooter
 
