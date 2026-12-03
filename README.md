@@ -119,7 +119,13 @@ A comparative research project evaluating seven machine learning models for phis
 - Confusion matrix, ROC-AUC and performance evaluation.
 - Before-and-after model comparison.
 
-**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · XGBoost · Imbalanced-learn · Matplotlib · Seaborn
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,numpy,pandas" />
+
+**Machine Learning:** Python · Scikit-learn · XGBoost · Imbalanced-learn
+
+**Data Analysis:** NumPy · Pandas · Matplotlib · Seaborn
+
+**Techniques:** SMOTE · Feature Selection · Classification
 
 [GitHub Repository →](https://github.com/lamia23tasnim/Phishing-URL-Detection-ML)
 
