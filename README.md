@@ -98,7 +98,22 @@ A 3D zombie maze shooter game developed using OpenGL as part of the CSE423 Compu
 
 ## Research & Learning
 
-I am continuously exploring new technologies, strengthening my technical knowledge, and developing practical skills through hands-on projects.
+### 🔬 Phishing URL Detection Using Machine Learning
+
+**MACHINE LEARNING · CYBERSECURITY · CLASSIFICATION**
+
+A comparative research project evaluating seven machine learning models for phishing URL detection, with correlation-based feature selection and SMOTE-based class balancing.
+
+**Key Highlights**
+- Comparative analysis of 7 ML classifiers.
+- Feature engineering and correlation analysis.
+- SMOTE-based class balancing.
+- Confusion matrix, ROC-AUC and performance evaluation.
+- Before-and-after model comparison.
+
+**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · XGBoost · Imbalanced-learn · Matplotlib · Seaborn
+
+[GitHub Repository →](https://github.com/lamia23tasnim/Phishing-URL-Detection-ML)
 
 ---
 
