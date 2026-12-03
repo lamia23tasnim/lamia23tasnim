@@ -49,6 +49,31 @@ A smart financial management platform built for freelancers and small teams. Sta
 [**Visit Site →**](https://stackwise-client-ruddy.vercel.app)
 
 ---
+### 🎟️ NexEvent
+
+**FULL-STACK WEB APPLICATION · EVENT MANAGEMENT · ROLE-BASED DASHBOARDS**
+
+A comprehensive event management platform built with Laravel to simplify event planning, attendee registration, and organizer operations. NexEvent brings event creation, registration management, attendee engagement, and administrative operations together in one centralized platform.
+
+**Key Highlights**
+
+- Event creation, editing, and management.
+- Attendee registration and ticket management.
+- Dedicated Organizer and Admin dashboards.
+- Registration tracking and attendee management.
+- Event announcements and notifications.
+- Speaker and session management.
+- Event check-in and certificate management.
+
+**Tech Stack:** PHP · Laravel 12 · MySQL · Blade · Tailwind CSS · JavaScript · Railway
+
+[GitHub Repository →](https://github.com/lamia23tasnim/NexEvent)
+
+[Visit Site →](https://nexevent-production-5b855893.up.railway.app)
+
+---
+
+
 
 
 ## Research & Learning
