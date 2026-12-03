@@ -27,9 +27,29 @@ I enjoy turning ideas into practical projects and continuously expanding my know
 - Problem Solving
 - Research & Innovation
 
+
 ## Projects
 
-*Coming soon — a collection of my academic, personal, and research projects.*
+### 💰 Stackwise
+**FULL-STACK WEB APPLICATION · FINANCIAL MANAGEMENT · AI INTEGRATION**
+
+A smart financial management platform built for freelancers and small teams. Stackwise brings subscription tracking, income and expense management, cash flow forecasting, client profitability analysis, and AI-assisted tax reporting into one platform.
+
+**Key Highlights**
+- Subscription tracking and overlapping tool detection.
+- Alternative tool recommendations and usage analytics.
+- Income, expense and cash flow management.
+- Client profitability analysis.
+- AI-assisted tax deduction scanning.
+- Team spending requests and payment integration.
+
+**Tech Stack:** React 19 · Node.js · Express 5 · MongoDB · Redux Toolkit · Tailwind CSS · Gemini AI
+
+[**GitHub Repository →**](https://github.com/lamia23tasnim/Stackwise)  
+[**Visit Site →**](https://stackwise-client-ruddy.vercel.app)
+
+---
+
 
 ## Research & Learning
 
