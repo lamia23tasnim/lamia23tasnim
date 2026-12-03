@@ -73,6 +73,26 @@ A comprehensive event management platform built with Laravel to simplify event p
 
 ---
 
+### ❄️ Frost Siege – 3D Zombie Maze Shooter
+
+**3D GAME DEVELOPMENT · COMPUTER GRAPHICS · OPENGL**
+
+A 3D zombie maze shooter game developed using OpenGL as part of the CSE423 Computer Graphics course. Frost Siege explores 3D game development through an interactive maze-based shooting experience, combining graphical rendering with game-oriented programming concepts.
+
+**Key Highlights**
+
+- 3D zombie maze shooter game concept.
+- Maze-based 3D game environment.
+- OpenGL-based graphics and rendering.
+- Interactive gameplay experience.
+- Computer graphics and 3D visualization.
+
+**Tech Stack:** OpenGL · Computer Graphics · 3D Game Development
+
+[GitHub Repository →](https://github.com/lamia23tasnim/CSE423_Frost_Siege_Game)
+
+---
+
 
 
 
