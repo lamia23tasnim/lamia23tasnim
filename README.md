@@ -27,6 +27,16 @@ I enjoy turning ideas into practical projects and continuously expanding my know
 - Problem Solving
 - Research & Innovation
 
+## 💼 Experience
+
+### 🎓 Student Tutor (ST) — Department of Computer Science and Engineering (CSE)
+**BRAC University, Bangladesh**
+
+- Serving as a Student Tutor under the Department of Computer Science and Engineering.
+- Supporting students in their academic learning and coursework.
+- Contributing to a collaborative academic environment through peer guidance and learning support.
+
+**Skills:** Academic Mentoring · Communication · Problem Solving · Technical Knowledge
 
 ## Projects
 
