@@ -43,7 +43,13 @@ A smart financial management platform built for freelancers and small teams. Sta
 - AI-assisted tax deduction scanning.
 - Team spending requests and payment integration.
 
-**Tech Stack:** React 19 · Node.js · Express 5 · MongoDB · Redux Toolkit · Tailwind CSS · Gemini AI
+
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,redux,tailwind,js" />
+
+**Software:** React 19 · Node.js · Express 5 · MongoDB · Redux Toolkit · Tailwind CSS
+
+**AI Integration:** Gemini AI
 
 [**GitHub Repository →**](https://github.com/lamia23tasnim/Stackwise)  
 [**Visit Site →**](https://stackwise-client-ruddy.vercel.app)
@@ -64,6 +70,8 @@ A comprehensive event management platform built with Laravel to simplify event p
 - Event announcements and notifications.
 - Speaker and session management.
 - Event check-in and certificate management.
+
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,tailwind,js" />
 
 **Tech Stack:** PHP · Laravel 12 · MySQL · Blade · Tailwind CSS · JavaScript · Railway
 
